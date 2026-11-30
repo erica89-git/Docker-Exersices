@@ -1,0 +1,8 @@
+URL:
+https://youtube-dl-erica.onrender.com
+
+Description:
+I deployed a containerized web application using Render.
+The Docker image was built with GitHub Actions and published to Docker Hub as erispi/youtube-dl:latest.
+Render pulls the public Docker image from Docker Hub and runs it as a web service.
+The application is publicly accessible through the URL above.
